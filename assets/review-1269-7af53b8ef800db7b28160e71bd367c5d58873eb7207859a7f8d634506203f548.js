@@ -1,4 +1,4 @@
-const campusWalkOptions="?libraryHill=1&hillLight=1&libraryJoin=1&liteBatch=1&studentEntryDetail=1&miraeroWalk=1&miraeroSouth=1&vr074Zebra=1&vr074CornerPavers=1&vr074LibraryCurb=1&vr071Apron=1&dormCurbTrim=1&rv069LeftFrontage=1&court398Walk=1&dormWall=1&libraryRest=1&engineeringIsland=1&gajwaRoad=1&gajwaCrossing=1&gajwaHump=1&libraryShortEdge=1&engineeringVerge=1&engineeringBank=1&workshopBank=1&workshopStone=1&agriCrossing=1&agriLane=1&eng406Walk=1&courtPark=1&workshopParking=1&conventionEast=1&gymEast=1&northConnectorPaint=1&northGatePavers=1&northGateEastPavers=1&northGateZebraTrial=1&northPlazaCornerTrial=1&contextToneTrial=1&northWoodContext=1&museumForecourt=1&museumEastPavers=1&g29FirstZebra=1&g29RightPaving=1&g29Landing=1&g29Frontage=1&g29Gravel=1&dormHillSidewalk=1&dormReturn=1&dormDrive=1&dormLamp=1&dormCurb=1&dormUphillPlan=1&dormNoseRibbon=1&dormUphillRepair=1&dormLandingTip=1&dorm5Apron=1&dormRoadFeel=1&dormLgUpper=1&dormLgBlocks=1&dormLgEntry=1&dormLgRoof=1&dormRoadsideCurb=1&dormAdminFrontage=1&dorm5BikeShelter=1&dorm5BikeApproach=1&dormReturnProbe=1&dorm5RoadJoint=1&g29WhiteRail=1&dorm5ParkedBikes=1&dormHillUpperWalk=1&dormHillAsphaltSeam=1&dormHillWallStripe=1&dormHillPaverBand=1&dormHillPaverJoin=1&dormHillPaverVerge=1&dormHillPaverStraight=1&dormHillPaverContinuity=1&dormHillBranchMouth=1&dormHillDrainEdge=1&animal505Crossing=1&animal505EastCrossing=1&animal505RedRibbon=1&animal505WestRibbon=1&animal505NorthJoin=1&animal505Bank=1&animal505EastWalk=1&animal505EastCurb=1&dormWallBendBank=1&dormWallBendGutter=1&hillParkingIslandTrial=1&hillCornerPlantTrial=1&engineering135Verge=1&eng406BikeTrial=1&engineering407BankTrial=1&northRoadsideBank=1&west402Paint=1&dormSidewalkAudit=1&dot076NavFrameMemo=1&rv065LandingEdge=1&rv065BranchEdge=1&rv070WallJoints=1&rv070GutterLink=1&vr077WarningPavers=1&vr077CourtBrick=1&dot077RectShelter=1&dot077RedFloor=1&dot076GroundCoexist=1&dot076RibbonCoexist=1&phase2TennisFence=1&rv066PhysicalCurb=1&phase2TennisHump=1&rv380SouthWalk=1&art304LowerWalk=1&eng344Curb=1&eng359Verge=1&stage42RearWalk=1&stage42StandWalk=1&stage42WallContact=1&eng344ShelterVerge=1&eng407LotCurb=1&eng407Sidewalk=1&roundaboutLanding=1&roundaboutSeam=1&bukmunZebra=1&bukmunApron=1&bukmunEastCurb=1&bukmunWedge=1&bukmunNorthCurb=1&bukmunDriveApproach=1&bukmunDriveBand=1&bukmunDriveNorth=1&libraryEastGutterContinued=1&libraryFootingAligned=1&libraryFootingEnds=1&libraryWideningJoin=1&libraryApronSurfaceTrial=1&libraryOppositeCurbTrial=1&libraryOppositeSpliceTrial=1&libraryOldPaverFootTrial=1&libraryEastPaverContinuation=1&libraryEastCrossingLanding=1&libraryEastZebra=1&libraryEastPlazaRamp=1&gnu202LegacySurfaceTrial=1&gnu202EntranceBankCut=1&gnu202RibbonClear=1&gnu202TreeClear=1&gnu202ShoulderClear=1&gnu202RedPaverFoot=1&gnu202CurbTopFoot=1&edu302FootingTrial=1&eng407EastShoulder=1&tennisEastGradedEdge=1";
+const campusWalkOptions="?campusMulti=1&libraryHill=1&hillLight=1&libraryJoin=1&liteBatch=1&studentEntryDetail=1&miraeroWalk=1&miraeroSouth=1&vr074Zebra=1&vr074CornerPavers=1&vr074LibraryCurb=1&vr071Apron=1&dormCurbTrim=1&rv069LeftFrontage=1&court398Walk=1&dormWall=1&libraryRest=1&engineeringIsland=1&gajwaRoad=1&gajwaCrossing=1&gajwaHump=1&libraryShortEdge=1&engineeringVerge=1&engineeringBank=1&workshopBank=1&workshopStone=1&agriCrossing=1&agriLane=1&eng406Walk=1&courtPark=1&workshopParking=1&conventionEast=1&gymEast=1&northConnectorPaint=1&northGatePavers=1&northGateEastPavers=1&northGateZebraTrial=1&northPlazaCornerTrial=1&contextToneTrial=1&northWoodContext=1&museumForecourt=1&museumEastPavers=1&g29FirstZebra=1&g29RightPaving=1&g29Landing=1&g29Frontage=1&g29Gravel=1&dormHillSidewalk=1&dormReturn=1&dormDrive=1&dormLamp=1&dormCurb=1&dormUphillPlan=1&dormNoseRibbon=1&dormUphillRepair=1&dormLandingTip=1&dorm5Apron=1&dormRoadFeel=1&dormLgUpper=1&dormLgBlocks=1&dormLgEntry=1&dormLgRoof=1&dormRoadsideCurb=1&dormAdminFrontage=1&dorm5BikeShelter=1&dorm5BikeApproach=1&dormReturnProbe=1&dorm5RoadJoint=1&g29WhiteRail=1&dorm5ParkedBikes=1&dormHillUpperWalk=1&dormHillAsphaltSeam=1&dormHillWallStripe=1&dormHillPaverBand=1&dormHillPaverJoin=1&dormHillPaverVerge=1&dormHillPaverStraight=1&dormHillPaverContinuity=1&dormHillBranchMouth=1&dormHillDrainEdge=1&animal505Crossing=1&animal505EastCrossing=1&animal505RedRibbon=1&animal505WestRibbon=1&animal505NorthJoin=1&animal505Bank=1&animal505EastWalk=1&animal505EastCurb=1&dormWallBendBank=1&dormWallBendGutter=1&hillParkingIslandTrial=1&hillCornerPlantTrial=1&engineering135Verge=1&eng406BikeTrial=1&engineering407BankTrial=1&northRoadsideBank=1&west402Paint=1&dormSidewalkAudit=1&dot076NavFrameMemo=1&rv065LandingEdge=1&rv065BranchEdge=1&rv070WallJoints=1&rv070GutterLink=1&vr077WarningPavers=1&vr077CourtBrick=1&dot077RectShelter=1&dot077RedFloor=1&dot076GroundCoexist=1&dot076RibbonCoexist=1&phase2TennisFence=1&rv066PhysicalCurb=1&phase2TennisHump=1&rv380SouthWalk=1&art304LowerWalk=1&eng344Curb=1&eng359Verge=1&stage42RearWalk=1&stage42StandWalk=1&stage42WallContact=1&eng344ShelterVerge=1&eng407LotCurb=1&eng407Sidewalk=1&roundaboutLanding=1&roundaboutSeam=1&bukmunZebra=1&bukmunApron=1&bukmunEastCurb=1&bukmunWedge=1&bukmunNorthCurb=1&bukmunDriveApproach=1&bukmunDriveBand=1&bukmunDriveNorth=1&libraryEastGutterContinued=1&libraryFootingAligned=1&libraryFootingEnds=1&libraryWideningJoin=1&libraryApronSurfaceTrial=1&libraryOppositeCurbTrial=1&libraryOppositeSpliceTrial=1&libraryOldPaverFootTrial=1&libraryEastPaverContinuation=1&libraryEastCrossingLanding=1&libraryEastZebra=1&libraryEastPlazaRamp=1&gnu202LegacySurfaceTrial=1&gnu202EntranceBankCut=1&gnu202RibbonClear=1&gnu202TreeClear=1&gnu202ShoulderClear=1&gnu202RedPaverFoot=1&gnu202CurbTopFoot=1&edu302FootingTrial=1&eng407EastShoulder=1&tennisEastGradedEdge=1";
 window.__miraeroFootTrial=true;window.__miraeroFootOn=true;window.__rv245SouthTrial=true;window.__rv245SouthOn=true;
 // FV2 verification scheduling helpers (campus_work/20261125-prologue-1269-fv2-play-verify)
 // "play": guard results are computed once per frame and buffer contents on the rolling sweep.
@@ -84932,8 +84932,8 @@ async function boot() {
   };
 
   // Private CAMPUS previews only. Replace the picker comment anchor with this include + anchor.
-  if(new URLSearchParams(campusWalkOptions).get('campusMulti')==='1'){
-    const ownId=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');
+  if(location.origin==='https://tndud2505-ops.github.io' && new URLSearchParams(campusWalkOptions).get('campusMulti')==='1'){
+    let ownId='';
     const remote=new Map(), enabledKeys=new Set(['jinu','yellow-sub']);
     const pollMs=220, staleMs=4400, maxPeers=11, limit=5000;
     let lastSelf=null, timer=0, raf=0, current=null, lastFrame=0, suspended=false, connected=false, lastSuccess=0;
@@ -85002,7 +85002,7 @@ async function boot() {
       const b=document.createElement('button');b.type='button';b.className='gajwa-pair-button';b.id=['pair-hug','pair-cheek','pair-accept','pair-decline'][i];
       b.textContent=label;b.style.cssText='padding:6px 8px;margin:3px;border-radius:6px;background:#fff4e5;color:#18363c;border:0;cursor:pointer';return b;
     });
-    dotPair.append(dotPairLabel,...dotPairButtons);document.body.append(dotPair);
+    dotPair.append(dotPairLabel,...dotPairButtons);
     const dotPairName=kind=>kind==='hug'?'\uD3EC\uC639':'\uBCFC \uBF40\uBF40';
     const dotPairWho=id=>remote.get(id)?.character==='jinu'?'\uD30C\uB780 \uC9C0\uB204':'\uB178\uB780 \uCE90\uB9AD\uD130';
     let dotPairCmd=null,dotPairOffer=null,dotPairMotion=null,dotPairNote=null,dotPairReset=0;
@@ -85287,38 +85287,40 @@ async function boot() {
     }
     const clearLocal=()=>{
       if(timer){clearTimeout(timer);timer=0;}
-      current?.abort();current=null;
+      const socket=current;current=null;socket?.close();
       if(raf){cancelAnimationFrame(raf);raf=0;}
       for(const id of remote.keys())removePeer(id);
       connected=false;waveUntil=-Infinity;dotLandAnnounceUntil=0;lastFrame=0;dotPairOffer=null;dotPairMotion=null;dotPairCmd=null;dotPairNote=null;dotPairShown=null;dotPairNumbers.clear();dotPairNext=1;if(dotPairRender!==null){cancelAnimationFrame(dotPairRender);dotPairRender=null;}reportCount();
     };
     function enqueue(ms=pollMs){
-      if(!document.hidden&&!suspended&&!timer&&!current)timer=setTimeout(exchange,ms);
+      if(!document.hidden&&!suspended&&!timer)timer=setTimeout(exchange,ms);
     }
-    async function exchange(){
+    function exchange(){
       timer=0;
-      if(document.hidden||suspended||current)return;
-      const self=snapshot();if(!self){enqueue(450);return;}
-      const c=new AbortController();current=c;
-      const timeout=setTimeout(()=>c.abort(),1650);let retry=pollMs;
-      try{
-        const dotCommand=dotPairCmd;dotPairCmd=null;
-        const r=await fetch('/__gajwa/presence',{method:'POST',credentials:'same-origin',cache:'no-store',
-          headers:{'Content-Type':'application/json'},body:JSON.stringify({...self,gesture:dotCommand??undefined}),signal:c.signal});
-        if(!r.ok)throw Error('presence '+r.status);
-        const data=await r.json();
-        if(!Array.isArray(data?.players))throw Error('presence response');
-        if(document.hidden||suspended||current!==c)return;
-        connected=true;lastSuccess=performance.now();merge(data.players,lastSuccess);pairFromServer(data.gestures);
-      }catch{
-        retry=850;
-        if(current===c&&performance.now()-lastSuccess>staleMs){
-          connected=false;for(const id of remote.keys())removePeer(id);reportCount();render();
-        }
-      }finally{
-        clearTimeout(timeout);
-        if(current===c){current=null;enqueue(retry);}
+      if(document.hidden||suspended)return;
+      const self=snapshot();
+      if(!self){enqueue(450);return;}
+      if(!current){
+        const socket=current=new WebSocket('wss://gajwa-campus-meet-426197b.tndud2503.workers.dev/meet');
+        lastSuccess=performance.now();
+        socket.onmessage=event=>{
+          if(current!==socket)return;
+          const data=JSON.parse(event.data);
+          ownId=data.id;
+          connected=true;lastSuccess=performance.now();
+          merge(data.players,lastSuccess);
+        };
+        socket.onclose=()=>{
+          if(current!==socket)return;
+          clearLocal();render();enqueue(4000+Math.random()*2000);
+        };
       }
+      if(performance.now()-lastSuccess>8000){
+        clearLocal();render();enqueue(3000);return;
+      }
+      if(current.readyState===WebSocket.OPEN&&!current.bufferedAmount)
+        current.send(JSON.stringify(self));
+      enqueue();
     }
     document.addEventListener('visibilitychange',()=>{if(document.hidden)clearLocal();else enqueue(30);});
     window.addEventListener('pagehide',()=>{suspended=true;clearLocal();});
